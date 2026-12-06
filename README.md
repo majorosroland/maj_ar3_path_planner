@@ -50,3 +50,18 @@ colcon build --packages-select maj_ar3_path_planner
 source install/setup.bash
 ros2 launch maj_ar3_path_planner planner.launch.py
 ```
+
+---
+
+## Algoritmus részlet (C++)
+
+A Gauss-görbe alapú íves pályatervezés magja a `path_planner_node.cpp` fájlból:
+
+```cpp
+double influence = std::exp(-(dx * dx) / (2.0 * 1.1 * 1.1));
+y += ((obs_y >= y) ? -1.35 : 1.35) * influence;
+```
+
+## AI-eszközök használata
+
+A dokumentáció (`README.md`) és a C++ forrásfájlok (`path_planner_node.cpp`, `obstacle_generator_node.cpp`) a Google Gemini segítségével készültek.
