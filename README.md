@@ -50,6 +50,12 @@ A harmadik verzióban a tervező horizontját és az akadálymező sűrűségét
 
 ---
 
+### Szimuláció működés közben (Videó)
+
+img/demo.mp4
+
+---
+
 ## Fordítás és futtatás
 
 A csomag fordításához és elindításához WSL2 (Ubuntu 22.04) és ROS 2 Humble környezetben futtasd az alábbi parancsokat:
