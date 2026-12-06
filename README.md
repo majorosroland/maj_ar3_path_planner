@@ -18,3 +18,13 @@ cd ~/ros2_ws
 colcon build --packages-select maj_ar3_path_planner
 source install/setup.bash
 ros2 launch maj_ar3_path_planner planner.launch.py
+
+### 2. Mérföldkő (v2.0) – Simított íves pálya és kanyarodó 3D járműmodell
+
+A második verzióban a töréspontos elkerülést lágy, Gauss-görbe alapú taszító mező váltotta fel. A jármű az útvonal érintője alapján számított orientációval (`yaw`) fordul a kanyarokban, és egy kételemű 3D modellként (karosszéria + tető) jelenik meg a `/moving_vehicle` topicra.
+
+![RViz Simulation v2.0](img/rviz_screenshot_v2.png)
+
+**A 2. verzió főbb fejlesztései:**
+* **Íves pályatervezés:** Sűrűbb mintavételezés (`dx = 0.08`) és Gauss-alapú akadályelkerülés a lágy S-kanyarokért.
+* **Orientált 3D jármű:** A pálya irányába forduló, kételemű kisautó marker a `/moving_vehicle` topicra.
