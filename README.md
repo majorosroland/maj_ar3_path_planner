@@ -39,6 +39,17 @@ A második mérföldkőben a szögletes, hirtelen irányváltásokkal járó pá
 
 ---
 
+### 3. Mérföldkő (v3.0) – Bővített 32 méteres szlalom pálya és nagyobb kitérésű kanyarok
+
+A harmadik verzióban a tervező horizontját és az akadálymező sűrűségét megnöveltük a látványosabb, összetettebb manőverek érdekében:
+* **Hosszabb tervezési horizont:** A pálya hossza 20 méterről **32 méterre** (`x <= 32.0`) nőtt.
+* **Sűrűbb akadálymező:** Az akadályok számát 15-ről **22-re** emeltük a pálya középvonalában (`y ∈ [-5.5, 5.5]`).
+* **Intenzívebb kitérés:** Szélesebb érzékelési zónával (`2.6 m`) és nagyobb oldalsó kitéréssel (`2.1 m`) mély S-kanyarok jönnek létre.
+
+![RViz Simulation v3.0](img/rviz_screenshot_v3.png)
+
+---
+
 ## Fordítás és futtatás
 
 A csomag fordításához és elindításához WSL2 (Ubuntu 22.04) és ROS 2 Humble környezetben futtasd az alábbi parancsokat:

@@ -14,7 +14,7 @@ class ObstacleGeneratorNode : public rclcpp::Node
 public:
   ObstacleGeneratorNode() : Node("obstacle_generator_node")
   {
-    this->declare_parameter<int>("num_obstacles", 15);
+    this->declare_parameter<int>("num_obstacles", 22);
     this->declare_parameter<double>("area_size_x", 30.0);
     this->declare_parameter<double>("area_size_y", 20.0);
     this->declare_parameter<double>("obstacle_radius", 0.8);
@@ -41,7 +41,7 @@ private:
     std::random_device rd;
     std::mt19937 gen(rd());
     std::uniform_real_distribution<> dis_x(2.0, area_x - 2.0);
-    std::uniform_real_distribution<> dis_y(-area_y / 2.0 + 1.0, area_y / 2.0 - 1.0);
+    std::uniform_real_distribution<> dis_y(-5.5, 5.5);
 
     markers_.markers.clear();
 

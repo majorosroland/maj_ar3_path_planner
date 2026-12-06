@@ -32,14 +32,14 @@ private:
     path.header.frame_id = "map";
 
     std::vector<double> xs, ys;
-    for (double x = 0.0; x <= 20.0; x += 0.08) {
+    for (double x = 0.0; x <= 32.0; x += 0.08) {
       double y = 0.0;
       for (const auto &marker : msg->markers) {
         double dx = x - marker.pose.position.x;
         double obs_y = marker.pose.position.y;
-        if (std::abs(obs_y - y) < 1.8) {
+        if (std::abs(obs_y - y) < 2.6) {
           double influence = std::exp(-(dx * dx) / (2.0 * 1.1 * 1.1));
-          y += ((obs_y >= y) ? -1.35 : 1.35) * influence;
+          y += ((obs_y >= y) ? -2.1 : 2.1) * influence;
         }
       }
       xs.push_back(x);
