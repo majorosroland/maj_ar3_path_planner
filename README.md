@@ -52,7 +52,7 @@ A harmadik verzióban a tervező horizontját és az akadálymező sűrűségét
 
 ### Szimuláció működés közben (Videó)
 
-https://github.com/majorosroland/maj_ar3_path_planner/raw/main/img/demo.mp4
+![RViz Simulation Demo](img/demo.gif)
 
 ---
 
